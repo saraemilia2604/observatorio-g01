@@ -9,3 +9,8 @@
 {"momento_utc": "2026-12-15T22:43:16+00:00", "corrida": "49666078944", "equipo": "g01", "nivel": "WARNING", "evento": "FP.CPI.TOTL.ZG: intento 3 falló; espero 8 s y reintento", "error": "SIMULACRO: el Banco Mundial no contesta (falla provocada a propósito)"}
 {"momento_utc": "2026-12-15T22:43:24+00:00", "corrida": "49666078944", "equipo": "g01", "nivel": "ERROR", "evento": "la fuente falló: FP.CPI.TOTL.ZG: no contestó después de 4 intentos (SIMULACRO: el Banco Mundial no contesta (falla provocada a propósito))"}
 {"momento_utc": "2026-12-15T22:43:24+00:00", "corrida": "49666078944", "equipo": "g01", "nivel": "INFO", "evento": "plan B: se conservan intactos los datos y el informe de la última corrida buena"}
+{"momento_utc": "2026-12-15T22:44:44+00:00", "corrida": "49666363205", "equipo": "g01", "nivel": "INFO", "evento": "inicio de la corrida", "simulacro": false}
+{"momento_utc": "2026-12-15T22:44:44+00:00", "corrida": "49666363205", "equipo": "g01", "nivel": "INFO", "evento": "FP.CPI.TOTL.ZG: recibido"}
+{"momento_utc": "2026-12-15T22:44:44+00:00", "corrida": "49666363205", "equipo": "g01", "nivel": "INFO", "evento": "NE.CON.PRVT.PC.KD.ZG: recibido"}
+{"momento_utc": "2026-12-15T22:44:44+00:00", "corrida": "49666363205", "equipo": "g01", "nivel": "INFO", "evento": "datos aprobados y guardados", "filas": 22, "archivo": "data/indicadores_g01.csv"}
+{"momento_utc": "2026-12-15T22:44:46+00:00", "corrida": "49666363205", "equipo": "g01", "nivel": "INFO", "evento": "informe PDF generado", "archivo": "reports/informe_g01.pdf", "paginas": 2, "kb": 73}
