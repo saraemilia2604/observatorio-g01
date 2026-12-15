@@ -46,7 +46,7 @@ jobs:
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           MODO_ENVIO: ${{ github.event.inputs.modo || 'real' }}
-          SIMULACRO_FALLA: ${{ github.event.inputs.simulacro || 'false' }}
+          SIMULAR_FALLA: ${{ github.event.inputs.simulacro || 'false' }}
         run: |
           python distribuir_informe.py
 
