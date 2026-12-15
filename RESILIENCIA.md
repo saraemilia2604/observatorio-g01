@@ -29,7 +29,7 @@ Cuando la corrida sale roja, se conservan intactos `data/indicadores_g01.csv` y 
 
 ## Quién atiende la alerta
 
-**[Nombre y apellido]**, responsable de la corrida del robot. Revisa `logs/salud_g01.csv` y la corrida en la pestaña Actions.
+**Nombre y apellido**, responsable de la corrida del robot. Revisa `logs/salud_g01.csv` y la corrida en la pestaña Actions.
 
 ## Historial de referencia
 
