@@ -17,9 +17,9 @@ https://api.worldbank.org/v2/country/ECU/indicator/{codigo}?format=json&date=201
 
 ## Cómo se verificó el dato
 
-- Fecha de verificación: dd/mm/aaaa
-- Valores comparados a mano contra la fuente original: cuántos, por ejemplo 4
-- Resultado: coinciden / hubo diferencias y cuáles
+- Fecha de verificación: 15/12/2026
+- Valores comparados a mano contra la fuente original: 4
+- Resultado: coinciden
 
 ## Última captura
 
@@ -27,4 +27,4 @@ Cada corrida queda registrada en `logs/bitacora_g01.jsonl` con su fecha y hora U
 
 ## Responsable de fuentes
 
-Nombre y apellido
+Sara Sanchez
