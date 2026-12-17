@@ -3,3 +3,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-15T22:43:24+00:00,49666078944,rojo,la fuente falló: FP.CPI.TOTL.ZG: no contestó después de 4 intentos (SIMULACRO: el Banco Mundial no contesta (falla provocada a propósito)),0,14.0
 2026-12-15T22:44:46+00:00,49666363205,verde,todo bien,22,2.2
 2026-12-16T20:52:38+00:00,49902047031,verde,todo bien,22,2.4
+2026-12-17T17:45:49+00:00,50117605877,verde,todo bien,22,2.0
